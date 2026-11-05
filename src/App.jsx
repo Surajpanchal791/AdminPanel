@@ -2,6 +2,7 @@
 import { Routes, Route } from "react-router-dom";
 import AdminLayout from "./layout/AdminLayouts";
 import Dashboard from "./pages/Dashboard";
+import UsersPage from "./pages/Users";
 
 function PlaceholderPage({ title }) {
   return (
@@ -20,7 +21,7 @@ function App() {
 
         <Route 
         path="/users" 
-        element={<PlaceholderPage title="Users" />} 
+        element={<UsersPage />} 
         />
 
         <Route

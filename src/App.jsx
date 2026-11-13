@@ -3,6 +3,7 @@ import { Routes, Route } from "react-router-dom";
 import AdminLayout from "./layout/AdminLayouts";
 import Dashboard from "./pages/Dashboard";
 import UsersPage from "./pages/Users";
+import KYC from "./pages/KYC";
 
 function PlaceholderPage({ title }) {
   return (
@@ -20,14 +21,9 @@ function App() {
         <Route path="/" element={<Dashboard />} />
 
         <Route 
-        path="/users" 
-        element={<UsersPage />} 
-        />
+        path="/users"  element={<UsersPage />}  />
 
-        <Route
-         path="/kyc"
-          element={<PlaceholderPage title="KYC & Compliance" />}
-         />
+        <Route path="/kyc" element={<KYC />} />
 
         <Route
           path="/transactions/deposits"

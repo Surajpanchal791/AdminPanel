@@ -1,9 +1,11 @@
 
 import { useState } from "react";
+import { Outlet } from "react-router-dom";
+
 import Sidebar from "../components/Sidebar";
 import Navbar from "../components/Navbar";
 
-function AdminLayout({ children }) {
+function AdminLayout() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   function toggleSidebar() {
@@ -25,7 +27,7 @@ function AdminLayout({ children }) {
         <Navbar onMenuClick={toggleSidebar} />
 
         <section className="page-content">
-          {children}
+          <Outlet />
         </section>
       </main>
     </div>

@@ -56,7 +56,7 @@ const menuGroups = [
 
 // Direct navigation links
 const singleItems = [
-  { label: "Dashboard", icon: LayoutDashboard, path: "/" },
+  { label: "Dashboard", icon: LayoutDashboard, path: "/dashboard" },
   { label: "Users", icon: Users, path: "/users" },
   { label: "KYC & Compliance", icon: ShieldCheck, path: "/kyc" },
   { label: "Fees", icon: DollarSign, path: "/fees" },

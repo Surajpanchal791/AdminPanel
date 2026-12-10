@@ -1,11 +1,12 @@
 
 import { useLocation } from "react-router-dom";
+import {Bell,ShieldUser,Menu} from "lucide-react";
 
 function Navbar({ onMenuClick }) {
   const location = useLocation();
 
   const pageTitles = {
-    "/": "Dashboard",
+    "/dashboard": "Dashboard",
     "/users": " Users Details",
     "/kyc": "KYC",
     "/transactions/deposits": "Deposits",
@@ -34,7 +35,7 @@ function Navbar({ onMenuClick }) {
           onClick={onMenuClick}
           aria-label="Open navigation menu"
         >
-          ☰
+          <Menu size={22} className="menu-icon" />
         </button>
 
         <div>
@@ -45,13 +46,12 @@ function Navbar({ onMenuClick }) {
 
       <div className="navbar-right">
         <button className="notification-button">
-          🔔 Notifications
+          <Bell size={22} className="notification-icon" /> Notifications
+        </button>
+        <button className="profile-button">
+          <ShieldUser size={22} className="profile-icon" /> Super Admin
         </button>
 
-        <div className="navbar-profile">
-          <div className="avatar">SA</div>
-          <span>Super Admin</span>
-        </div>
       </div>
     </header>
   );

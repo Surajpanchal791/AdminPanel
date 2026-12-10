@@ -218,17 +218,6 @@ button {
   flex-shrink: 0;
 }
 
-.avatar {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: #374151;
-  display: grid;
-  place-items: center;
-  font-size: 12px;
-  font-weight: bold;
-  flex-shrink: 0;
-}
 
 .sidebar-footer strong,
 .sidebar-footer span {
@@ -282,15 +271,24 @@ button {
   font-size: 13px;
 }
 
-.navbar-right,
-.navbar-profile {
+.navbar-right {
   display: flex;
-  align-items: center;
+ /* align-items: center;*/
   gap: 12px;
 }
 
-.navbar-profile {
-  font-size: 13px;
+.profile-button {
+ border: 1px solid #e2e8f0;
+  background: white;
+  color: #1e293b;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-button:hover, .notification-button:hover, .menu-icon:hover {
+  background: #f1f5f9;
 }
 
 .notification-button {
@@ -303,8 +301,18 @@ button {
   transition: background 0.2s ease;
 }
 
-.notification-button:hover {
-  background: #f1f5f9;
+.notification-icon {
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.profile-icon {
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.menu-icon{
+  vertical-align: middle;
 }
 
 /* Hidden on desktop; displayed on mobile */
@@ -379,9 +387,6 @@ button {
     font-size: 18px;
   }
 
-  .navbar-profile span {
-    display: none;
-  }
 
   .page-content {
     padding: 20px;
@@ -406,10 +411,6 @@ button {
     display: none;
   }
 
-  .navbar-right,
-  .navbar-profile {
-    gap: 6px;
-  }
 
   .notification-button {
     padding: 8px;
